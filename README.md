@@ -64,13 +64,15 @@ Estou desenvolvendo meus conhecimentos por meio de exercícios e projetos práti
 - Estruturas de repetição
 - Resolução de problemas computacionais
 
+
 <div align="center">
 
-[![Meus repositórios](https://img.shields.io/badge/MEUS%20REPOSITÓRIOS-0353A4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Carlos10-Jc?tab=repositories)
-
-[![Atividades Python](https://img.shields.io/badge/ATIVIDADES%20PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Carlos10-Jc/Atividades.Python)
+<a href="https://github.com/Carlos10-Jc?tab=repositories">
+  <img src="https://img.shields.io/badge/MEUS_REPOSITÓRIOS-0353A4?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
+
 
 ---
 
