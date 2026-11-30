@@ -1,17 +1,9 @@
- <div align="center">
+ 
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4B79A1&height=200&section=header&text=John%20Carlos&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20em%20forma%C3%A7%C3%A3o%20%7C%20Tecnologia%20e%20Programa%C3%A7%C3%A3o&descAlignY=58&descSize=16" width="100%" />
-
-# John Carlos
-### Desenvolvedor de Sistemas em Formação
-
-![GitHub](https://img.shields.io/badge/GitHub-Carlos10--Jc-181717?style=for-the-badge&logo=github) ![Python](https://img.shields.io/badge/Python-Em%20aprendizado-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Status](https://img.shields.io/badge/Status-Estudando-success?style=for-the-badge)
-
-*"Transformando conhecimento em código, uma linha de cada vez."*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A40,50:0353A4,100:00A6FB&height=200&section=header&text=John%20Carlos&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20em%20forma%C3%A7%C3%A3o%20%7C%20Tecnologia%20e%20Programa%C3%A7%C3%A3o&descAlignY=58&descSize=16" width="100%" />
 
 </div>
-
----
 
 ## Sobre mim
 
@@ -28,19 +20,45 @@ Tenho interesse em aprender novas tecnologias, criar projetos e transformar idei
 - Explorando novas tecnologias
 - Buscando evoluir constantemente como desenvolvedor
 
+---
+
 ## Tecnologias e ferramentas
 
 Atualmente, estou estudando e desenvolvendo conhecimentos nas seguintes tecnologias:
 
-| Tecnologia | Conhecimento |
+| Tecnologia | Nível de conhecimento |
 |:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=python" width="35"/> Python | Em aprendizado |
-| <img src="https://skillicons.dev/icons?i=git" width="35"/> Git | Em aprendizado |
-| <img src="https://skillicons.dev/icons?i=github" width="35"/> GitHub | Em aprendizado |
-| <img src="https://skillicons.dev/icons?i=vscode" width="35"/> Visual Studio Code | Utilizando |
+| Python | Em aprendizado |
+| Git | Em aprendizado |
+| GitHub | Em aprendizado |
+| Visual Studio Code | Utilizando |
 | Lógica de programação | Em desenvolvimento |
+
+---
 
 ## Conhecimentos em desenvolvimento
 
-- **Python:** variáveis, tipos de dados, funções e estruturas de programação.
-- **Lógica de programação:** algoritmos, estruturas
+- **Python:** variáveis, tipos de dados, funções e estruturas de programação
+- **Lógica de programação:** algoritmos, estruturas condicionais e de repetição
+- **Git e GitHub:** versionamento e armazenamento de projetos
+- **Visual Studio Code:** ambiente de desenvolvimento
+
+---
+
+## Objetivos
+
+- Aprimorar meus conhecimentos em Python
+- Desenvolver meus primeiros projetos
+- Aprender novas linguagens de programação
+- Evoluir na área de Desenvolvimento de Sistemas
+- Construir minha carreira na tecnologia
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6FB,50:0353A4,100:061A40&height=100&section=footer" width="100%" />
+
+**Obrigado pela visita ao meu perfil!**
+
+</div>
