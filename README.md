@@ -21,6 +21,7 @@ Estou construindo minha trajetória na área da tecnologia, desenvolvendo conhec
 Atualmente, estou focado em aprender Python, aprimorar minha capacidade de resolver problemas e desenvolver meus primeiros projetos.
 
 **Atualmente:**
+
 - Estudando Desenvolvimento de Sistemas
 - Aprendendo Python e lógica de programação
 - Desenvolvendo atividades práticas
@@ -30,6 +31,8 @@ Atualmente, estou focado em aprender Python, aprimorar minha capacidade de resol
 ---
 
 ## Tecnologias e ferramentas
+
+Atualmente, estou estudando e desenvolvendo conhecimentos nas seguintes tecnologias:
 
 <div align="center">
 
@@ -63,19 +66,9 @@ Estou desenvolvendo meus conhecimentos por meio de exercícios e projetos práti
 
 <div align="center">
 
-[![Repositórios](https://img.shields.io/badge/MEUS%20REPOSITÓRIOS-0353A4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Carlos10-Jc?tab=repositories)
+[![Meus repositórios](https://img.shields.io/badge/MEUS%20REPOSITÓRIOS-0353A4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Carlos10-Jc?tab=repositories)
 
-</div>
-
----
-
-## Estatísticas do GitHub
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Carlos10-Jc&show_icons=true&theme=tokyonight&bg_color=061A40&title_color=00A6FB&icon_color=00A6FB&text_color=FFFFFF&border_color=0353A4&hide_border=false" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carlos10-Jc&layout=compact&theme=tokyonight&bg_color=061A40&title_color=00A6FB&text_color=FFFFFF&border_color=0353A4" />
+[![Atividades Python](https://img.shields.io/badge/ATIVIDADES%20PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Carlos10-Jc/Atividades.Python)
 
 </div>
 
